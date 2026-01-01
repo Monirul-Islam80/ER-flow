@@ -1,0 +1,5 @@
+{
+  "name": "ER Diagram Editor",
+  "description": "A web-based tool to create, edit, and manage Entity-Relationship diagrams. Users can add entities and attributes, connect them with relationships, and arrange them on a canvas.",
+  "requestFramePermissions": []
+}
